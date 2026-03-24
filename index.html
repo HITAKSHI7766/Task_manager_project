@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Task Manager</title>
+
+</head>
+<style>
+    body {
+  font-family: Arial;
+  text-align: center;
+}
+
+input, button {
+  padding: 8px;
+  margin: 5px;
+}
+
+li {
+  list-style: none;
+  margin: 8px;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+</style>
+<body>
+
+  <h1>Task Manager</h1>
+
+  <input type="text" id="taskInput" placeholder="Enter task">
+  <button id="addBtn">Add</button>
+
+  <div>
+    <button onclick="filterTasks('all')">All</button>
+    <button onclick="filterTasks('completed')">Completed</button>
+    <button onclick="filterTasks('pending')">Pending</button>
+  </div>
+
+  <ul id="taskList"></ul>
+
+  <script src="script.js"></script>
+</body>
+</html>
